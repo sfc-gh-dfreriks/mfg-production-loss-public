@@ -7,8 +7,8 @@ import ChartCard from '@/components/ChartCard';
 import ReactECharts from '@/components/Chart';
 import PageState from '@/components/PageState';
 
-// The canonical objects in canonical.yml, in flow order (quote to cash); each is a silver model in dbt/models/intermediate.
-const OBJECTS = ['functional_location', 'equipment', 'notification', 'maintenance_order', 'maintenance_plan', 'measurement', 'well', 'well_downtime', 'sensor_tag', 'sensor_daily', 'sensor_reading', 'alarm', 'inspection_plan', 'inspection_result', 'ldar_survey', 'leak'];
+// The canonical objects in canonical.yml, in flow order (SAP money, then AVEVA machine data); each is a silver model in dbt/models/intermediate.
+const OBJECTS = ['plant', 'work_center', 'activity_price', 'material_cost', 'sales_line', 'production_order', 'order_confirmation', 'line_asset', 'line_stream', 'stream_value', 'loss_event', 'reason_code'];
 const LAYERS = ['source', 'staging', 'silver', 'gold'] as const;
 const LAYER_LABEL: Record<string, string> = { source: 'Bronze: native ERP tables', staging: 'dbt staging adapters', silver: 'Silver: canonical model', gold: 'Gold: marts' };
 const LAYER_COLOR: Record<string, string> = { source: '#94a3b8', staging: '#29b5e8', silver: '#8b5cf6', gold: '#f59e0b' };

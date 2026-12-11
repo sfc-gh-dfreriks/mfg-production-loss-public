@@ -18,18 +18,16 @@ export interface FlowLink { source: string; target: string; value: number; activ
 export interface FlowModel { nodes: FlowNode[]; links: FlowLink[]; lineage: { nodes: any[]; edges: any[] } }
 
 const OBJECT_LABEL: Record<string, string> = {
-  FUNCTIONAL_LOCATION: 'Functional location', EQUIPMENT: 'Equipment', NOTIFICATION: 'Notification', MAINTENANCE_ORDER: 'Work order',
-  MAINTENANCE_PLAN: 'Maintenance plan', MEASUREMENT: 'Measurement doc', WELL: 'Well', WELL_DOWNTIME: 'Well downtime',
-  SENSOR_TAG: 'Sensor tag', SENSOR_DAILY: 'Sensor daily', SENSOR_READING: 'Sensor hourly', ALARM: 'Alarm',
-  INSPECTION_PLAN: 'Inspection plan', INSPECTION_RESULT: 'Inspection result', LDAR_SURVEY: 'LDAR survey', LEAK: 'Methane leak',
+  PLANT: 'Plant', WORK_CENTER: 'Work center', ACTIVITY_PRICE: 'Activity price', MATERIAL_COST: 'Material cost',
+  SALES_LINE: 'Sales item', PRODUCTION_ORDER: 'Production order', ORDER_CONFIRMATION: 'Confirmation',
+  LINE_ASSET: 'Line asset', LINE_STREAM: 'Line stream', STREAM_VALUE: 'Stream value', LOSS_EVENT: 'Loss event', REASON_CODE: 'Reason code',
 };
 // Gold in the 3D views = only the analytical marts the app's pages deliver. The dbt graph also tags
 // per-source enrichment views (enr_*), metadata tables and source coverage as gold; those stay on the
 // Lineage page but are left out here.
 const MART_LABEL: Record<string, string> = {
-  dim_asset: 'Asset 360', fct_work_order: 'Work orders', fct_failure: 'Failures', mart_reliability_class: 'MTBF / MTTR',
-  fct_sensor_daily: 'Sensor trends', mart_asset_risk_score: 'Asset risk', mart_deferred_production: 'Deferred production',
-  mart_inspection_compliance: 'Inspections', fct_methane_leak: 'Methane leaks', mart_methane_monthly: 'Methane monthly',
+  dim_line: 'Lines & value per hour', fct_loss_usd: 'Loss tree (USD)', fct_loss_event: 'Loss events', fct_line_hour: 'Line hours',
+  mart_line_oee: 'OEE by line', mart_order_impact: 'Order impact',
 };
 const isAppMart = (n: any) => n.layer === 'gold' && n.name in MART_LABEL;
 

@@ -8,10 +8,10 @@ import PageState from '@/components/PageState';
 import Bars from '@/components/Bars';
 
 export const OBJECT_LABEL: Record<string, string> = {
-  FUNCTIONAL_LOCATION: 'Functional locations', EQUIPMENT: 'Equipment', NOTIFICATION: 'Notifications', MAINTENANCE_ORDER: 'Maintenance orders',
-  MAINTENANCE_PLAN: 'Maintenance plans', MEASUREMENT: 'Measurement documents', WELL: 'Wells (IS-Oil)', WELL_DOWNTIME: 'Well downtime (IS-Oil)',
-  SENSOR_TAG: 'Sensor tags', SENSOR_DAILY: 'Daily sensor summaries', SENSOR_READING: 'Hourly sensor values', ALARM: 'Alarms',
-  INSPECTION_PLAN: 'Inspection plans', INSPECTION_RESULT: 'Inspection results', LDAR_SURVEY: 'LDAR surveys', LEAK: 'Methane leaks',
+  PLANT: 'Plants', WORK_CENTER: 'Work centers', ACTIVITY_PRICE: 'Plan activity prices', MATERIAL_COST: 'Material standard cost',
+  SALES_LINE: 'Sales order items', PRODUCTION_ORDER: 'Production orders', ORDER_CONFIRMATION: 'Order confirmations',
+  LINE_ASSET: 'Line assets (AVEVA)', LINE_STREAM: 'Line streams (AVEVA)', STREAM_VALUE: 'Stream values (AVEVA)', LOSS_EVENT: 'Loss events (AVEVA)',
+  REASON_CODE: 'Reason codes (AVEVA)',
 };
 const OBJECTS = Object.keys(OBJECT_LABEL);
 export const SOURCE_BADGE: Record<string, string> = {

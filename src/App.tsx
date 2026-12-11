@@ -63,7 +63,7 @@ function AppShell() {
         </div>
         {NATIVE && (
           <div className="mb-4 rounded-lg border border-sky-200 bg-sky-50 px-4 py-2 text-xs text-sky-900">
-            Snowflake Native App: live queries over synthetic data bundled in this installation (SAP A = ECC, SAP B = S/4HANA, historian, RBI and LDAR on).
+            Snowflake Native App: live queries over synthetic data bundled in this installation (SAP A = S/4HANA, AVEVA CONNECT simulated).
             Ask Cortex runs live. Switching source systems needs the full deployment.
           </div>
         )}

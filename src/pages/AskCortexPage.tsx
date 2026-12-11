@@ -12,7 +12,7 @@ export default function AskCortexPage() {
           <Sparkles className="h-4 w-4" /> Cortex asset integrity analysis
         </div>
         <p className="mt-1 text-sm text-gray-600">
-          Ask a question across asset risk, work orders and backlog, failure modes, sensor trends, inspections, methane and LDAR. Cortex answers from live facts in the gold marts.</p>
+          Ask a question across production loss in dollars, OEE, downtime and changeover events, shifts, bottlenecks and SAP production orders. Cortex answers from live facts in the gold marts.</p>
       </div>
       <AskCortex topic="general" label="Analyse asset integrity performance" suggestions={SUGGESTIONS} />
     </div>
