@@ -1,0 +1,71 @@
+{
+  "askCortexPage": {
+    "topic": "general",
+    "suggestions": [
+      "Where are we losing the most margin, and which fix pays back first?",
+      "Which line and cause cost the most, and is it on a bottleneck?",
+      "What is one hour of downtime worth on each line?",
+      "Why does Valve assembly 3 lose so many hours but so few dollars?",
+      "Which changeovers overrun, and what do they cost?",
+      "Are rejects concentrated on one shift?"
+    ]
+  },
+  "pages": {
+    "overview": {
+      "topic": "overview",
+      "suggestions": [
+        "Where is margin being lost, and what should we fix first?",
+        "How did the loss trend week by week, and what drove it?"
+      ]
+    },
+    "loss-tree": {
+      "topic": "losstree",
+      "suggestions": [
+        "Which bucket and reason costs the most on each line?",
+        "How much of the loss is speed loss versus downtime?"
+      ]
+    },
+    "line-shift": {
+      "topic": "shift",
+      "suggestions": [
+        "Are rejects concentrated on the night shift, and on which line?",
+        "Which product changeovers overrun the most?"
+      ]
+    },
+    "events": {
+      "topic": "events",
+      "suggestions": [
+        "What were the most expensive downtime events, and which SAP orders did they hit?",
+        "Which reasons cause the most events, and how long do they last?"
+      ]
+    },
+    "order-impact": {
+      "topic": "orders",
+      "suggestions": [
+        "Which SAP production orders missed planned quantity, and why?",
+        "Which line has the lowest confirmed yield?"
+      ]
+    },
+    "bottleneck": {
+      "topic": "bottleneck",
+      "suggestions": [
+        "What is one hour of downtime worth on each line?",
+        "How would the loss change if machining became a bottleneck?"
+      ]
+    },
+    "aveva": {
+      "topic": "sources",
+      "suggestions": [
+        "What does AVEVA supply and what does SAP supply?",
+        "What changes when the AVEVA zero-copy connector replaces the simulated data?"
+      ]
+    },
+    "data-sources": {
+      "topic": "sources",
+      "suggestions": [
+        "What does each source supply, and what are the gaps?",
+        "What changes if SAP is read from ECC instead of S/4HANA?"
+      ]
+    }
+  }
+}
