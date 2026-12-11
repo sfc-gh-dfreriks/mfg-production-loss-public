@@ -69,8 +69,8 @@ function AppShell() {
         )}
         {STATIC && (
           <div className="mb-4 rounded-lg border border-amber-200 bg-amber-50 px-4 py-2 text-xs text-amber-900">
-            Public demo: a read-only snapshot of synthetic data (SAP A = ECC, SAP B = S/4HANA, historian, RBI and LDAR on). Filters show an exact basin
-            selection, or all/one basin with one equipment class. Cortex answers are pre-generated for the suggested questions.
+            Public demo: a read-only snapshot of synthetic data (SAP A = S/4HANA, AVEVA CONNECT simulated). Filters show an exact plant
+            selection, or all/one plant with one line. Cortex answers are pre-generated for the suggested questions.
           </div>
         )}
         {ASK[activePage] && (
