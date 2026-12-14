@@ -1,6 +1,6 @@
-# Production Loss in Dollars — public demo
+# Production Loss in Dollars - Aveva — public demo
 
-A static, no-login build of the **Production Loss in Dollars** app (manufacturing use case 03 in
+A static, no-login build of the **Production Loss in Dollars - Aveva** app (manufacturing use case 03 in
 [`mfg-use-cases`](https://github.com/sfc-gh-dfreriks/mfg-use-cases)), deployed to GitHub Pages:
 
 **https://sfc-gh-dfreriks.github.io/mfg-production-loss-public/**
